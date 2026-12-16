@@ -587,6 +587,10 @@ a {
   align-items: start;
 }
 
+.about-grid > * {
+  min-width: 0;
+}
+
 .about-copy p {
   margin: 0 0 14px;
   color: var(--slate-700);
@@ -648,6 +652,7 @@ a {
 }
 
 .table-scroll {
+  max-width: 100%;
   overflow-x: auto;
   border-radius: var(--radius-sm);
   border: 1px solid var(--slate-200);
@@ -1611,7 +1616,7 @@ a {
   .recruit-grid,
   .policy-grid,
   .contact-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .coaches-grid {
@@ -1712,5 +1717,21 @@ a {
   .sns-grid,
   .related-links-list {
     grid-template-columns: 1fr;
+  }
+
+  .roster-table {
+    min-width: 0;
+    font-size: 0.78rem;
+  }
+
+  .roster-table thead th,
+  .roster-table tbody td,
+  .roster-table tfoot td {
+    padding: 8px 4px;
+  }
+
+  .roster-table tbody th,
+  .roster-table tfoot th {
+    padding: 8px 6px;
   }
 }
